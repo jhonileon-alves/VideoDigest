@@ -29,7 +29,7 @@ Só lembrando: isso vale só pra sessão atual do terminal, fechou e abriu de no
 Depois de instalar tudo e setar a chave, é só rodar o script:
 
 ```bash
-python nome_do_script.py
+python videodigest.py
 ```
 
 Cola o link do vídeo quando ele pedir e espera — ele baixa o vídeo, extrai o áudio, transcreve e no final já te devolve o resumo.
